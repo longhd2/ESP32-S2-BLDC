@@ -1,0 +1,40 @@
+# ESP32-S2 Mini + EC11 + existing motor driver, CLK frequency mode.
+# CLK is a COMMAND signal. Never connect it to motor power terminals.
+substitutions:
+  device_name: "s2-bldc-fan"
+  board: "lolin_s2_mini"
+  clk_pin: "GPIO4"
+  clk_channel: "0"
+  encoder_clk_pin: "GPIO5"
+  encoder_dt_pin: "GPIO6"
+  encoder_sw_pin: "GPIO7"
+  logger_baud_rate: "0"
+  firmware_version: "s2-clk-1.0"
+  # Start OFF after every reset; no automatic motor restart.
+  speed_restore_mode: "ALWAYS_OFF"
+  # Trial range inherited from the upstream frequency-mode driver.
+  # NOT verified for G1147. Confirm against a working controller/measurement.
+  default_frequency: "150"
+  freq_min: "100"
+  freq_max: "320"
+  speed_duty_mode_val: "false"
+  clk_inverted: "false"
+
+packages:
+  base: !include ../../common/base.yaml
+
+esp32:
+  variant: ESP32S2
+
+# Local browser controls; Home Assistant is optional.
+web_server:
+  port: 80
+  local: true
+  version: 3
+
+# EC11 keeps working without a Home Assistant server.
+api:
+  reboot_timeout: 0s
+
+wifi:
+  reboot_timeout: 0s

@@ -1,0 +1,1 @@
+Firmware đã build với ESPHome 2026.11.3, LOLIN S2 Mini 4MB. Wi-Fi mẫu CHANGE_ME / CHANGE_ME_1234. Thử EC11/xung khi chưa nối động cơ; sửa secrets và build lại để dùng Wi-Fi thật. Chưa thử trên động cơ G1147.

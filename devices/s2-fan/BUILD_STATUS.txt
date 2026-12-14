@@ -1,0 +1,8 @@
+ESPHome 2026.11.3
+Target: lolin_s2_mini / ESP32S2 / 4MB flash
+Source upstream: dbb1b336315d6738c44342621df75771f0ec34fa
+Checks: s2-fan config PASS; original t1-fan config PASS; s2-fan full compile PASS.
+RAM: 116832 / 172032 bytes (67.9%)
+Flash app: 856762 / 1835008 bytes (46.7%)
+No physical hardware test performed. Motor frequency range and FR/BR unverified.
+Included firmware has CHANGE_ME / CHANGE_ME_1234 Wi-Fi placeholders.
